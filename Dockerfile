@@ -1,5 +1,5 @@
 # 第一阶段：构建环境
-FROM python:3.11-alpine AS builder
+FROM python:3.13-alpine AS builder
 
 # 设置工作目录
 WORKDIR /app
@@ -16,7 +16,7 @@ RUN /venv/bin/pip install --upgrade pip
 RUN /venv/bin/pip install -r requirements.txt
 
 # 第二阶段：运行环境
-FROM python:3.11-alpine
+FROM python:3.13-alpine
 
 # 设置工作目录
 WORKDIR /app
